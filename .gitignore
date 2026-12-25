@@ -1,0 +1,20 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and editor/OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter generated state
+.ipynb_checkpoints/
